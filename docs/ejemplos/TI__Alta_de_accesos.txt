@@ -1,0 +1,10 @@
+PROCEDIMIENTO DE ALTA DE ACCESOS PARA NUEVOS INGRESOS (DOCUMENTO FICTICIO DE EJEMPLO)
+Área: Tecnologías de la Información.
+Todo nuevo ingreso recibe su correo corporativo y acceso a los sistemas el primer día de trabajo, siempre que la solicitud se haga a tiempo.
+
+Cómo solicitar los accesos:
+Paso 1: La jefatura directa escribe a soporte-ti@andeslogistica.cl al menos 5 días hábiles antes de la fecha de ingreso.
+Paso 2: Indica nombre completo, cargo, área, fecha de ingreso y sistemas requeridos (correo, ERP, VPN).
+Paso 3: TI crea las cuentas y entrega las credenciales provisorias a la jefatura el día anterior al ingreso.
+
+El acceso a sistemas financieros requiere autorización adicional del área de Finanzas.
